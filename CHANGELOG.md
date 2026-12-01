@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/edwingoogle1/mrb-greeting/compare/v1.0.1...v1.0.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update dependency com.example.mrb:mrb-common to v1.1.1 ([5935f71](https://github.com/edwingoogle1/mrb-greeting/commit/5935f71443e081f19d5f9fc7376a1b4b5f8c6fb0))
+
 ## [1.0.1](https://github.com/edwingoogle1/mrb-greeting/compare/v1.0.0...v1.0.1) (2026-12-01)
 
 

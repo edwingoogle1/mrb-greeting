@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>com.example.mrb</groupId>
+    <artifactId>mrb-parent</artifactId>
+    <version>1.0.0</version> <!-- a RELEASED parent -->
+    <relativePath/>          <!-- don't look in ../ : always resolve from a repository -->
+  </parent>
+
+  <artifactId>mrb-greeting</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+  <name>MRB :: Greeting</name>
+
+  <properties>
+    <!-- Which RELEASE of the upstream repo we build against. Bump deliberately. -->
+    <mrb-common.version>1.0.0</mrb-common.version>
+  </properties>
+
+  <!--
+    Where to DOWNLOAD released mrb-* artifacts (including the parent POM itself,
+    which is why this can't live only in the parent). '*' = any repo of the owner.
+    Credentials for server id "github" come from ~/.m2/settings.xml (or CI).
+  -->
+  <repositories>
+    <repository>
+      <id>github</id>
+      <url>https://maven.pkg.github.com/__GITHUB_OWNER__/*</url>
+      <snapshots><enabled>false</enabled></snapshots>
+    </repository>
+  </repositories>
+
+  <dependencies>
+    <dependency>
+      <groupId>com.example.mrb</groupId>
+      <artifactId>mrb-common</artifactId>
+      <version>${mrb-common.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+</project>
